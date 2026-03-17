@@ -1,0 +1,35 @@
+<style>
+.colores {
+    background-color: lightblue;
+    padding: 20px;
+}
+
+.colores h1 {
+    color: red;
+}
+
+.colores p {
+    font-size: 20px;
+}
+
+/* AGREGA ESTO ABAJO */
+div.colores {
+    background-color: lightblue !important;
+    padding: 20px;
+    display: block;
+}
+.caja {
+    background-color: gray;
+    border: 2px solid black;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.caja h2 {
+    font-weight: bold;
+}
+
+.caja p {
+    font-size: 16px;
+}
+</style>
